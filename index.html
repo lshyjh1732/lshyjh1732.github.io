@@ -1,8 +1,74 @@
 ---
-layout: home
-author_profile: true
-header:
-  overlay_color: "#4b6b8a"
-  overlay_filter: 0.35
-excerpt: "임수하의 블로그에 오신 것을 환영합니다."
+permalink: /
 ---
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }}의 작은 작업실</title>
+<meta name="description" content="AI와 정보보안, 만들고 배우는 과정을 기록하는 개인 포트폴리오">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap');
+:root{--ink:#594b38;--wood:#80552f;--cream:#fff4d9;--gold:#e8bd70;--green:#71865b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'Gowun Dodum',sans-serif;background:#f6dba7}
+.scene{min-height:100vh;position:relative;overflow:hidden;background:linear-gradient(#8dc8d0 0%,#c6dfc0 56%,#e8d39a 57%,#b8bd78 100%);padding:38px 20px 64px}
+.sun{position:absolute;top:70px;right:13%;width:86px;height:86px;background:#ffe7a0;border-radius:50%;box-shadow:0 0 0 14px #ffe7a033}
+.cloud{position:absolute;background:#fff4dc;border-radius:30px;width:110px;height:28px;opacity:.9;box-shadow:25px -15px 0 -2px #fff4dc,55px 0 0 -5px #fff4dc}.c1{top:100px;left:9%}.c2{top:190px;right:12%;transform:scale(.7)}
+.hill{position:absolute;bottom:0;left:-5%;width:110%;height:190px;background:#8caa68;clip-path:polygon(0 45%,18% 20%,37% 50%,60% 10%,82% 45%,100% 15%,100% 100%,0 100%);opacity:.9}
+.content{position:relative;z-index:1;max-width:980px;margin:0 auto;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:4px;color:#53694a;font-weight:bold;margin-top:28px}
+h1{font-family:'Jua',sans-serif;font-size:clamp(42px,8vw,76px);color:#fff8df;text-shadow:4px 5px 0 #8a5c37,7px 8px 0 #60442f;margin:10px 0 8px;letter-spacing:2px}
+.subtitle{font-size:16px;color:#4f6144;margin:0 auto 30px}
+.sign{display:inline-block;background:#fff0c9;border:5px solid #8b5d35;outline:3px solid #f8d995;box-shadow:0 8px 0 #62452f, inset 0 0 0 3px #d9a45e;padding:15px 32px;margin:10px auto 34px;transform:rotate(-1deg)}
+.sign strong{font-family:'Jua';font-size:22px;color:#79512f}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:690px;margin:0 auto}
+.menu a{display:block;text-decoration:none;background:linear-gradient(145deg,#f9dfaa,#e9bd7c);border:5px solid #81532f;box-shadow:0 7px 0 #573d2b,inset 0 0 0 3px #ffedc8;padding:22px 12px 18px;transition:transform .15s,filter .15s}
+.menu a:hover{transform:translateY(-5px);filter:brightness(1.06)}
+.menu .en{display:block;font:12px 'Jua';letter-spacing:2px;color:#98704a;margin-bottom:7px}.menu strong{font:26px 'Jua';color:#65452d}
+.icon{font-size:26px;display:block;margin-bottom:7px}
+.lower{display:flex;justify-content:space-between;align-items:center;max-width:690px;margin:36px auto 0;gap:12px}
+.small-link{color:#fff8dc;text-decoration:none;text-shadow:1px 2px #674b30;font-weight:bold;background:#668052;border:3px solid #f5dfad;padding:10px 15px;box-shadow:0 4px #4e633e}
+.small-link:hover{filter:brightness(1.1)}
+.panel{position:relative;z-index:2;max-width:850px;margin:26px auto;background:#fff5dc;border:4px solid #91643b;box-shadow:0 6px 0 #62452f;padding:28px 24px}
+.panel h2{font:26px 'Jua';margin:0 0 16px;color:#76502f}
+.post-list{display:grid;gap:10px;text-align:left}.post{padding:13px 15px;background:#f8e7c4;border:1px solid #dfc18d}.post a{color:#65452d;text-decoration:none;font-weight:bold}.post small{display:block;color:#8b7657;margin-top:5px}
+.faq details{padding:12px 0;border-bottom:1px dashed #d1b27c;text-align:left}.faq summary{cursor:pointer;font-weight:bold}
+footer{position:relative;z-index:2;text-align:center;color:#fff8dc;text-shadow:1px 2px #60452f;margin-top:40px;font-size:13px}
+@media(max-width:520px){.scene{padding:22px 14px 45px}.menu{gap:12px}.menu a{padding:17px 7px}.menu strong{font-size:22px}.lower{margin-top:28px}.sign{padding:12px 20px}}
+</style>
+</head>
+<body>
+<main class="scene">
+<div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="hill"></div>
+<div class="content">
+<p class="eyebrow">A LITTLE PLACE TO BUILD & DISCOVER</p>
+<h1>SUHA'S WORKSHOP</h1>
+<p class="subtitle">AI와 정보보안, 배우고 만들며 기록하는 작은 작업실</p>
+<div class="sign"><strong>어서 와요! 오늘도 새로운 걸 만들어 볼까요?</strong></div>
+<nav class="menu" aria-label="메인 메뉴">
+<a href="#latest"><span class="icon">✉️</span><span class="en">NEW POST</span><strong>새 글</strong></a>
+<a href="#posts"><span class="icon">📚</span><span class="en">POST LIST</span><strong>글 목록</strong></a>
+<a href="/about/"><span class="icon">🌷</span><span class="en">ABOUT</span><strong>소개하기</strong></a>
+<a href="#projects"><span class="icon">🧰</span><span class="en">PORTFOLIO</span><strong>프로젝트</strong></a>
+</nav>
+<div class="lower">
+<a class="small-link" href="#faq">? 블로그 안내</a>
+<a class="small-link" href="https://github.com/lshyjh1732/lshyjh1732.github.io/issues">☏ 문의하기</a>
+</div>
+</div>
+</main>
+<section class="panel" id="latest"><h2>🌱 새로 올라온 글</h2><div class="post-list">
+{% for post in site.posts limit:3 %}<article class="post"><a href="{{ post.url | relative_url }}">{{ post.title }}</a><small>{{ post.date | date: "%Y년 %m월 %d일" }}</small></article>{% else %}<p>첫 번째 기록을 준비하고 있어요. 곧 새로운 글이 올라옵니다!</p>{% endfor %}
+</div></section>
+<section class="panel" id="posts"><h2>📖 글 목록</h2><div class="post-list">
+{% for post in site.posts %}<article class="post"><a href="{{ post.url | relative_url }}">{{ post.title }}</a><small>{{ post.date | date: "%Y년 %m월 %d일" }}{% if post.categories.size > 0 %} · {{ post.categories | join: ", " }}{% endif %}</small></article>{% else %}<p>아직 등록된 글이 없습니다.</p>{% endfor %}
+</div></section>
+<section class="panel" id="projects"><h2>🧪 프로젝트 작업대</h2><p>AI 개발과 정보보안 분야에서 직접 만들고 실험한 프로젝트를 정리하는 공간입니다.</p><div class="post-list"><article class="post"><strong>AI 프로젝트</strong><small>FACT CHECK AI · EASY GOV 등 AI 활용 프로젝트</small></article><article class="post"><strong>정보보안 / 해킹 학습</strong><small>보안 기초, 실습 기록, 배운 내용과 결과 정리</small></article></div></section>
+<section class="panel faq" id="faq"><h2>❔ 블로그 이용 안내</h2>
+<details><summary>이 블로그에는 어떤 글이 올라오나요?</summary><p>AI 개발, 정보보안 학습, 개인 프로젝트 제작 과정을 기록합니다.</p></details>
+<details><summary>프로젝트 결과물도 볼 수 있나요?</summary><p>프로젝트 소개와 제작 과정, 배운 점을 차근차근 정리할 예정입니다.</p></details>
+<details><summary>문의나 제안은 어디로 보내나요?</summary><p>화면 위쪽의 문의하기를 눌러 GitHub 문의 페이지에서 남겨 주세요.</p></details>
+</section>
+<footer>© {{ site.time | date: "%Y" }} SUHA'S WORKSHOP · 천천히, 즐겁게 만들어 가는 중</footer>
+</body></html>
